@@ -9,7 +9,7 @@
   <a href="https://github.com/YosifElessawi"><img src="https://komarev.com/ghpvc/?username=YosifElessawi&color=blueviolet&style=flat-square" alt="profile views" /></a>
 </p>
 
-> **Agentic-Native Engineer** with a deep foundation in scalable full-stack architecture. I specialize in designing stateful, multi-turn AI systems (ReAct, Router Pattern) that autonomously execute complex, real-world orchestration. By architecting the entire stack—from vector databases (`pgvector`) to highly concurrent asynchronous backends (`FastAPI`, `Node.js`)—I ensure that cutting-edge AI features are seamlessly integrated into robust production applications, not just isolated sandbox scripts.
+> **Agentic-Native Engineer** with a deep foundation in scalable full-stack architecture. I specialize in designing stateful, multi-turn AI systems (ReAct, Router Pattern, Human-in-the-Loop) that autonomously execute complex, real-world orchestration. I run **Gemini 3.x on Vertex AI** with tiered model fallback, ship **hybrid pgvector RAG** over large document corpora, and harden it all with **LLM-as-judge evaluation** and **DSPy** prompt optimization. By architecting the entire stack—from vector store to highly concurrent asynchronous backends (`FastAPI`, `Node.js`) to live tracing—I ensure that cutting-edge AI features are integrated into robust production applications, not isolated sandbox scripts.
 
 ---
 
@@ -19,11 +19,12 @@ I go beyond prototyping to engineer **reliable, end-to-end AI systems**. My expe
 
 ```text
 🤖  Agentic AI     →  ReAct agents, Router Pattern, Human-in-the-Loop, Gemini Computer Use
-🔍  RAG Pipelines  →  pgvector, hybrid search, semantic deduplication
-📈  Observability  →  Evaluation datasets, LLM benchmarking, Logfire telemetry
+🔍  RAG Pipelines  →  pgvector hybrid search (HNSW + GIN), gemini-embedding-001, semantic dedup
+🧪  Eval & Tuning  →  LLM-as-judge frameworks, eval datasets, DSPy prompt optimization
+📈  Observability  →  Logfire + OpenTelemetry distributed tracing across the pipeline
 ⚡  Event-Driven   →  Async microservices, queuing, multi-model API orchestration
 🖥️  Full-Stack     →  FastAPI, NestJS, Next.js 15 (App Router), Electron (offline-first)
-☁️  Cloud & Ops    →  GCP, Docker, Terraform, CI/CD automated deployment pipelines
+☁️  Cloud & Ops    →  GCP / Vertex AI, Docker, Terraform, CI/CD deployment pipelines
 ```
 
 ---
@@ -34,9 +35,11 @@ I go beyond prototyping to engineer **reliable, end-to-end AI systems**. My expe
 <p>
   <img src="https://img.shields.io/badge/Python-Expert-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PydanticAI-Expert-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini_2.5-Advanced-4285F4?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini_3.x-Advanced-4285F4?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vertex_AI-Advanced-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSPy-Proficient-1C3D5A?style=flat-square"/>
   <img src="https://img.shields.io/badge/OpenAI-Advanced-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Logfire-Expert-FF6B35?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Logfire/OTel-Expert-FF6B35?style=flat-square"/>
   <img src="https://img.shields.io/badge/LangChain-Proficient-121212?style=flat-square"/>
   <img src="https://img.shields.io/badge/Pandas/NumPy-Proficient-150458?style=flat-square&logo=pandas&logoColor=white"/>
 </p>
